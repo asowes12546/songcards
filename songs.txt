@@ -10,7 +10,7 @@ https://open.spotify.com/track/0jKcY00sfmpnhRCLDXsWPC | 灌籃高手 | 1995
 https://open.spotify.com/track/4auleowVdRUDSLGb4tm5Xz | 七龍珠 | 1995
 https://open.spotify.com/track/1PdWDLJNk040dkuXoLLE2F | 海賊王 | 2001
 https://open.spotify.com/track/6MKOd8KDFzwpu8Vz6ccZU5 | 死神 | 2006
-https://open.spotify.com/track/0gzjmQxsXYN3tmChKYutFg | 哆啦A夢(小叮噹) | 1992
+https://open.spotify.com/track/0gzjmQxsXYN3tmChKYutFg | 哆啦A夢 | 1992
 https://open.spotify.com/track/1mDSoetZKnKrsXI5m6g24z | 蠟筆小新 | 1996
 https://open.spotify.com/track/3e5u2LOu6wlUTjMpUICCP3 | 櫻桃小丸子 | 1994
 https://open.spotify.com/track/2JuHNt1ogy92tYwpgMTJ4D | 烏龍派出所 | 2004
@@ -84,7 +84,7 @@ https://open.spotify.com/track/1774XGEDmmV7ynAzCQHrhU | 紫羅蘭永恆花園 | 
 https://open.spotify.com/track/0eHv2HCxtNv1g3IiydZHjO | 光之美少女 | 2005
 https://open.spotify.com/track/46gSk82duJtX3TTA182ruG | 電馭叛客：邊緣行者 | 2022
 https://open.spotify.com/track/1M9G7rtS145mE3KLwErInn | 狼與辛香料 | 2010
-https://open.spotify.com/track/60nwK1iMgnFCznF6FiNfts | 孤獨搖滾 | 2022
+https://open.spotify.com/track/4Ji17AjAdjf83FsIDcXe0J | 孤獨搖滾 | 2022
 https://open.spotify.com/track/2EmkTBTh964LQen4Vz0svg | 藥師少女的獨語 | 2023
 https://open.spotify.com/track/0vMBqdJIkmflvFk728hKH7 | 迷宮飯 | 2024
 https://open.spotify.com/track/7ovUcF5uHTBRzUpB6ZOmvt | 我推的孩子 | 2023
@@ -105,7 +105,7 @@ https://open.spotify.com/track/2BlDX1yfT0ea5wo0vjCKKa | MAGI魔奇少年 | 2013
 https://open.spotify.com/track/70L678TIFls9qDuGmOftaI | 男女蹺蹺板 | 1999
 https://open.spotify.com/track/0sHbdxyepJ11nCCUEOin35 | 終末的女武神 | 2021
 https://open.spotify.com/track/4qQTqlOWCftZYufh9uUzO9 | 無職轉生 -到了異世界就拿出真本事- | 2021
-https://open.spotify.com/track/2dMvgACc6ePE6sdF3DMwV2 | 魔法水果籃(幻影天使) | 2007
+https://open.spotify.com/track/2dMvgACc6ePE6sdF3DMwV2 | 魔法水果籃 | 2007
 https://open.spotify.com/track/13LAWsgJRQelNrEr5csuX0 | 吉伊卡哇 | 2024
 https://open.spotify.com/track/3tKctaOTES54dOySqLRoKV | PUI PUI 天竺鼠車車 | 2021
 https://open.spotify.com/track/38QUHqlB1JK7WIXhLWnaMM | 天空之城 | 2022

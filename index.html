@@ -57,6 +57,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     </button>
   </div>
   <div id="msgA" class="msg"></div>
+  <div id="ver" style="font-size:11px;opacity:.35;margin-top:2px">v1129-2</div>
 </section>
 
 <section id="B" class="scr">
@@ -217,7 +218,7 @@ $("start").onclick = async () => {
     try{ await de.requestFullscreen(); }
     catch(e){ note("請先允許全螢幕再開始（避免上方通知列顯示歌名）。"); return; }
   }
-  lock(); show("B"); startScan();
+  lock(); stopCurrent(); show("B"); startScan();
 };
 
 /* ---------- 掃描（只辨識取景框內的區域） ---------- */
@@ -267,10 +268,10 @@ function tick(t){
   }
   requestAnimationFrame(tick);
 }
-$("x").onclick = () => { stopScan(); latestId = null; pauseNow(); show("A"); refreshSpotify(); };
+$("x").onclick = () => { stopScan(); latestId = null; pauseNow().then(restoreVol); show("A"); refreshSpotify(); };
 
 /* ---------- 播放（指定手機裝置；加入佇列＋下一首為主，直接指定曲目為備援） ---------- */
-let deviceId = null, latestId = null;
+let deviceId = null, latestId = null, curVol = null, savedVol = null, volOK = true;
 const dq = first => deviceId ? (first ? "?" : "&") + "device_id=" + deviceId : "";
 async function spot(path, opt){
   const t = await getToken();
@@ -282,6 +283,7 @@ async function pickDevice(){
   const dev = list.find(x => x.type === "Smartphone" && x.is_active) || list.find(x => x.type === "Smartphone") ||
               list.find(x => x.is_active) || list[0];
   deviceId = dev ? dev.id : null;
+  if(dev && typeof dev.volume_percent === "number" && savedVol === null) curVol = dev.volume_percent;
   return dev;
 }
 const sendPlay = id => spot("/me/player/play" + dq(true), {method:"PUT", body:JSON.stringify({uris:["spotify:track:" + id], position_ms:0})});
@@ -299,12 +301,28 @@ async function queueNext(id){
     try{ const s = await spot("/me/player", {method:"GET"}); if(s.status === 200) j = await s.json(); }catch(e){}
     if(!j) continue;
     const it = j.item || {};
+    if(savedVol === null && j.device && typeof j.device.volume_percent === "number") curVol = j.device.volume_percent;
     if(it.id === id || (it.linked_from && it.linked_from.id === id)){
+      restoreVol();
       if(!j.is_playing) await spot("/me/player/play" + dq(true), {method:"PUT"}).catch(() => {});
       return r;
     }
   }
   return r;      // 逾時：交給後面的 verify 處理
+}
+const setVol = v => spot("/me/player/volume?volume_percent=" + v + dq(false), {method:"PUT"});
+function restoreVol(){
+  if(savedVol === null) return;
+  const v = savedVol; savedVol = null; store.del("vol");
+  setVol(v).catch(() => {});
+}
+// 下一張／開始掃描：先把音量壓到 0 再暫停。就算 Spotify 被喚醒時先把上一首放出來，也聽不到；新歌確認切換後才還原音量。
+function stopCurrent(){
+  let muted = null;
+  if(volOK && savedVol === null && curVol > 0){ savedVol = curVol; store.set("vol", String(curVol)); muted = setVol(0); }
+  pauseNow();
+  if(muted) muted.then(r => { if(!r.ok){ if([403, 404].includes(r.status)) volOK = false; savedVol = null; store.del("vol"); } })
+                 .catch(() => { savedVol = null; store.del("vol"); });
 }
 const pauseNow = () => spot("/me/player/pause" + dq(true), {method:"PUT"}).catch(() => {});
 
@@ -320,9 +338,9 @@ async function playTrack(id){
       r = await queueNext(id);
     }
     if(!r.ok && ![401, 403, 429].includes(r.status)) r = await sendPlay(id);
-  }catch(e){ handleErr(e); return; }
+  }catch(e){ restoreVol(); handleErr(e); return; }
   if(!r.ok){
-    playing = false; setIcon();
+    restoreVol(); playing = false; setIcon();
     if(r.status === 401) authLost();
     else if(r.status === 403) note("Spotify 拒絕了請求，請確認帳號是 Premium 且已加入 User Management。");
     else if(r.status === 429) note("請求太頻繁，請稍等幾秒再掃。");
@@ -338,7 +356,7 @@ async function verify(id, attempt){       // 向 Spotify 確認實際在播的�
     const r = await spot("/me/player", {method:"GET"});
     if(latestId !== id || r.status !== 200) return;
     const it = (await r.json()).item || {};
-    if(it.id === id || (it.linked_from && it.linked_from.id === id)) return;
+    if(it.id === id || (it.linked_from && it.linked_from.id === id)){ restoreVol(); return; }
     if(attempt === 0){ await sendPlay(id); setTimeout(() => verify(id, 1), 1800); }
     else note("Spotify 沒有切換到這首歌，請再掃一次。");
   }catch(e){}
@@ -350,9 +368,13 @@ $("pp").onclick = async () => {
   playing = true; setIcon();
   try{ await spot("/me/player/play" + dq(true), {method:"PUT"}); }catch(e){ handleErr(e); }
 };
-$("next").onclick = () => { latestId = null; playing = false; setIcon(); pauseNow(); show("B"); startScan(); };
+$("next").onclick = () => { latestId = null; playing = false; setIcon(); stopCurrent(); show("B"); startScan(); };
 
-(async () => { await handleRedirect(); refreshSpotify(); })();
+(async () => {
+  await handleRedirect(); await refreshSpotify();
+  const lv = store.get("vol");               // 上次在靜音狀態離開頁面：把音量還原
+  if(lv && spOK){ store.del("vol"); setVol(Number(lv)).catch(() => {}); }
+})();
 </script>
 </body>
 </html>

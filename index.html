@@ -13,7 +13,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 .scr{position:fixed;inset:0;display:none;flex-direction:column;align-items:center;padding:max(14px,env(safe-area-inset-top)) 20px max(16px,env(safe-area-inset-bottom));background:radial-gradient(120% 70% at 50% 100%,#3a1458 0%,#14091f 55%,#07040d 100%)}
 .scr.on{display:flex}
 .title{display:block;width:100%;max-width:420px;height:auto;margin-top:20px;overflow:visible;filter:drop-shadow(0 0 3px #ff2d95) drop-shadow(0 0 12px #ff2d95) drop-shadow(0 0 26px #ff2d9577)}
-.pill{margin:12px 0 10px;padding:6px 20px;border:2px solid var(--cyan);border-radius:14px;font-size:17px;text-shadow:0 0 8px var(--cyan);box-shadow:0 0 12px #35c8ff55,inset 0 0 10px #35c8ff33}
+.pillrow{display:flex;align-items:center;gap:10px;margin:12px 0 10px}
+.pill{margin:0;padding:6px 20px;border:2px solid var(--cyan);border-radius:14px;font-size:17px;background:none;text-shadow:0 0 8px var(--cyan);box-shadow:0 0 12px #35c8ff55}
+.ver{padding:4px 11px;border:1px solid #ffffff55;border-radius:12px;background:none;font-size:13px;color:#ffffffb8}
 #vinyl{flex:1;min-height:0;width:100%;max-width:420px}
 .main{width:100%;max-width:420px;height:58px;border:0;border-radius:18px;background:linear-gradient(#ff4aae,var(--pink));font-size:20px;font-weight:700;box-shadow:0 0 28px #ff2d9577;transition:transform .08s}
 .main:active{transform:scale(.98)}
@@ -41,16 +43,18 @@ button{font:inherit;color:inherit;cursor:pointer}
 #card svg{width:100%;height:100%;display:block}
 #pp{transition:transform .1s;transform-origin:32.5px 32.5px;cursor:pointer}
 #pp:active{transform:scale(.92)}
-#log,#dev{display:none}
-body.dev #log{display:block;position:fixed;left:6px;right:6px;top:6px;max-height:36vh;overflow:hidden;margin:0;padding:6px;border-radius:8px;background:#000c;font:10px/1.35 monospace;white-space:pre-wrap;z-index:9;pointer-events:none}
-body.dev #dev{display:block;width:100%;max-width:420px;font-size:13px;line-height:1.9}
+#logp{position:fixed;left:10px;right:10px;top:max(10px,env(safe-area-inset-top));max-height:64vh;display:flex;flex-direction:column;background:#0b0618f2;border:1px solid #ffffff33;border-radius:14px;box-shadow:0 8px 30px #000a;z-index:20}
+#logp[hidden]{display:none}
+.lh{display:flex;justify-content:space-between;align-items:center;padding:8px 8px 2px 14px;font-size:14px}
+#logx{width:36px;height:36px;border:0;border-radius:50%;background:#ffffff1f;font-size:18px;line-height:1}
+#log{margin:0;padding:6px 14px 14px;overflow:auto;flex:1;font:11px/1.45 monospace;white-space:pre-wrap}
 </style>
 </head>
 <body>
 
 <section id="A" class="scr on">
   <svg class="title" viewBox="-11.5 -11.5 457.0 123.0" role="img" aria-label="Hitster" fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#ff4aae" stroke-width="5.5"><path transform="translate(0.0 0)" d="M0 0V100M52 0V100M0 50.0H52"/><path transform="translate(72.0 0)" d="M0 0V100"/><path transform="translate(92.0 0)" d="M0 0H52M26.0 0V100"/><path transform="translate(164.0 0)" d="M52 0H12Q0 0 0 12V38Q0 50 12 50H40Q52 50 52 62V88Q52 100 40 100H0"/><path transform="translate(236.0 0)" d="M0 0H52M26.0 0V100"/><path transform="translate(308.0 0)" d="M52 12Q52 0 40 0H12Q0 0 0 12V88Q0 100 12 100H40Q52 100 52 88M0 50H44"/><path transform="translate(380.0 0)" d="M0 100V0H38Q52 0 52 14V36Q52 50 38 50H0M28 50L54 100"/></g><g stroke="#ffe3f2" stroke-width="1.92"><path transform="translate(0.0 0)" d="M0 0V100M52 0V100M0 50.0H52"/><path transform="translate(72.0 0)" d="M0 0V100"/><path transform="translate(92.0 0)" d="M0 0H52M26.0 0V100"/><path transform="translate(164.0 0)" d="M52 0H12Q0 0 0 12V38Q0 50 12 50H40Q52 50 52 62V88Q52 100 40 100H0"/><path transform="translate(236.0 0)" d="M0 0H52M26.0 0V100"/><path transform="translate(308.0 0)" d="M52 12Q52 0 40 0H12Q0 0 0 12V88Q0 100 12 100H40Q52 100 52 88M0 50H44"/><path transform="translate(380.0 0)" d="M0 100V0H38Q52 0 52 14V36Q52 50 38 50H0M28 50L54 100"/></g></svg>
-  <div class="pill">動畫版擴充</div>
+  <div class="pillrow"><div class="pill">動畫版擴充</div><button id="ver" class="ver">v1.0</button></div>
   <svg id="vinyl" viewBox="0 0 300 300" aria-hidden="true"></svg>
   <button id="start" class="main" disabled>立即開始</button>
   <div class="row">
@@ -60,8 +64,7 @@ body.dev #dev{display:block;width:100%;max-width:420px;font-size:13px;line-heigh
     </button>
   </div>
   <div id="msgA" class="msg"></div>
-  <div id="ver" style="font-size:12px;opacity:.5;padding:8px 14px">v1129-3（點我開啟測試選單）</div>
-  <div id="dev"></div>
+
 </section>
 
 <section id="B" class="scr">
@@ -77,7 +80,7 @@ body.dev #dev{display:block;width:100%;max-width:420px;font-size:13px;line-heigh
   <button id="next" class="main">下一張卡牌 →</button>
 </section>
 
-<pre id="log"></pre>
+<div id="logp" hidden><div class="lh"><span>使用紀錄・v1.0</span><button id="logx" aria-label="關閉">✕</button></div><pre id="log"></pre></div>
 <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js"></script>
 <script>
 const CLIENT_ID = "363209014a5b4083a42c931a67e4d726";
@@ -264,7 +267,7 @@ function tick(t){
     const n = Math.min(640, Math.round(side));
     roi.width = roi.height = n;
     rctx.drawImage(v, sx, sy, side, side, 0, 0, n, n);
-    const code = jsQR(rctx.getImageData(0, 0, n, n).data, n, n);
+    const code = jsQR(rctx.getImageData(0, 0, n, n).data, n, n, {inversionAttempts:"invertFirst"});
     if(code && code.data){
       const id = extractTrackId(code.data);
       if(id){ if(navigator.vibrate) navigator.vibrate(60); stopScan(); show("C"); playTrack(id); return; }
@@ -273,24 +276,21 @@ function tick(t){
   }
   requestAnimationFrame(tick);
 }
-$("x").onclick = () => { stopScan(); latestId = null; pauseNow().then(restoreVol); show("A"); refreshSpotify(); };
+$("x").onclick = () => { stopScan(); latestId = null; pauseNow(); show("A"); refreshSpotify(); };
 
-/* ---------- 播放：四種做法可在手機上切換比較（點首頁最下面的版本字樣開啟選單） ---------- */
-const METHODS = {1:"1 原版：暫停→佇列→下一首→立刻繼續", 2:"2 預熱喚醒：暫停後 seek 喚醒，等切歌完成才繼續", 3:"3 不暫停：靜音→直接指定曲目播放", 4:"4 先接管裝置(transfer)→直接指定曲目播放"};
-let method = Number(store.get("m")) || 1;
+/* ---------- 播放：先接管手機裝置，再直接指定曲目；失敗時改用「佇列＋下一首」備援 ---------- */
 const T0 = Date.now(), logs = [], sleep = ms => new Promise(res => setTimeout(res, ms));
-const L = m => { logs.push(((Date.now() - T0) / 1000).toFixed(1) + "s " + m); if(logs.length > 28) logs.shift(); $("log").textContent = logs.join("\n"); };
-$("dev").innerHTML = Object.entries(METHODS).map(([k, v]) => `<label style="display:block"><input type="radio" name="m" value="${k}" ${k == method ? "checked" : ""}> ${v}</label>`).join("");
-$("dev").onchange = e => { method = Number(e.target.value); store.set("m", String(method)); L("改用做法 " + method); };
-$("ver").onclick = () => document.body.classList.toggle("dev");
+const L = m => { logs.push(((Date.now() - T0) / 1000).toFixed(1) + "s " + m); if(logs.length > 60) logs.shift(); $("log").textContent = logs.join("\n"); };
+$("ver").onclick = () => { $("logp").hidden = false; $("log").scrollTop = $("log").scrollHeight; };
+$("logx").onclick = () => { $("logp").hidden = true; };
 
-let deviceId = null, latestId = null, curVol = null, savedVol = null, volOK = true;
+let deviceId = null, latestId = null;
 const dq = first => deviceId ? (first ? "?" : "&") + "device_id=" + deviceId : "";
 async function spot(path, opt){
   const t = await getToken();
   if(!t) throw new Error("auth");
   const r = await fetch("https://api.spotify.com/v1" + path, {...opt, headers:{Authorization:"Bearer " + t, "Content-Type":"application/json"}});
-  L(((opt && opt.method) || "GET") + " " + path.split("?")[0].replace("/me/player", "") + " → " + r.status);
+  L(((opt && opt.method) || "GET") + " " + path.split("?")[0].replace("/me/player", "/player") + " → " + r.status);
   return r;
 }
 async function pickDevice(){
@@ -298,31 +298,13 @@ async function pickDevice(){
   const dev = list.find(x => x.type === "Smartphone" && x.is_active) || list.find(x => x.type === "Smartphone") ||
               list.find(x => x.is_active) || list[0];
   deviceId = dev ? dev.id : null;
-  if(dev && typeof dev.volume_percent === "number" && savedVol === null) curVol = dev.volume_percent;
   return dev;
 }
 const sendPlay = id => spot("/me/player/play" + dq(true), {method:"PUT", body:JSON.stringify({uris:["spotify:track:" + id], position_ms:0})});
 const pauseNow = () => spot("/me/player/pause" + dq(true), {method:"PUT"}).catch(() => {});
-const setVol = v => spot("/me/player/volume?volume_percent=" + v + dq(false), {method:"PUT"});
-function restoreVol(){
-  if(savedVol === null) return;
-  const v = savedVol; savedVol = null; store.del("vol");
-  setVol(v).catch(() => {});
-}
-function failMute(r){ if(r && [403, 404].includes(r.status)) volOK = false; savedVol = null; store.del("vol"); pauseNow(); }
+const prepareNext = () => { latestId = null; pauseNow(); };      // 按「下一張卡牌」／「立即開始」：先把目前的歌暫停
 
-// 按「下一張卡牌」或「立即開始」時呼叫：把目前的歌停下來（依做法不同）
-function prepareNext(){
-  latestId = null;
-  if(method === 3 && volOK && curVol > 0 && savedVol === null){       // 做法 3：不暫停，只靜音，保持 Spotify 清醒
-    savedVol = curVol; store.set("vol", String(curVol));
-    setVol(0).then(r => { if(!r.ok) failMute(r); }).catch(() => failMute());
-    return;
-  }
-  pauseNow();
-  if(method === 2) setTimeout(() => spot("/me/player/seek?position_ms=0" + dq(false), {method:"PUT"}).catch(() => {}), 500);   // 暫停狀態下喚醒裝置
-}
-async function takeOver(){        // 做法 4：明確把播放權交給手機（不自動播放），等它變成使用中
+async function takeOver(){        // 明確把播放權交給手機（不自動播放），等它變成使用中
   const r = await spot("/me/player", {method:"PUT", body:JSON.stringify({device_ids:[deviceId], play:false})});
   for(let i = 0; i < 8 && r.ok; i++){
     await sleep(250);
@@ -331,46 +313,43 @@ async function takeOver(){        // 做法 4：明確把播放權交給手機�
   }
   return r;
 }
-async function queueNext(id, wait){
+async function queueNext(id){     // 備援：加入佇列→下一首→確認切到新歌才補「繼續播放」
   let r = await spot("/me/player/queue?uri=" + encodeURIComponent("spotify:track:" + id) + dq(false), {method:"POST"});
   if(!r.ok) return r;
   r = await spot("/me/player/next" + dq(true), {method:"POST"});
   if(!r.ok) return r;
-  if(!wait){ await spot("/me/player/play" + dq(true), {method:"PUT"}).catch(() => {}); return r; }      // 做法 1：下一首之後立刻繼續
-  for(let i = 0; i < 12; i++){                                                                         // 做法 2：確認切到新歌才繼續
+  for(let i = 0; i < 12; i++){
     await sleep(250);
     if(latestId !== id) return r;
     let j = null;
     try{ const s = await spot("/me/player", {method:"GET"}); if(s.status === 200) j = await s.json(); }catch(e){}
     if(!j) continue;
     const it = j.item || {};
-    if(savedVol === null && j.device && typeof j.device.volume_percent === "number") curVol = j.device.volume_percent;
     if(it.id === id || (it.linked_from && it.linked_from.id === id)){
-      restoreVol();
       if(!j.is_playing) await spot("/me/player/play" + dq(true), {method:"PUT"}).catch(() => {});
       return r;
     }
   }
   return r;
 }
-const direct = () => method >= 3;          // 做法 3、4 以「直接指定曲目」為主，做法 1、2 以「佇列＋下一首」為主
 
 async function playTrack(id){
-  latestId = id; playing = true; setIcon(); note("載入中…"); L("掃到 " + id.slice(0, 6) + "…（做法 " + method + "）");
+  latestId = id; playing = true; setIcon(); note("載入中…"); L("掃到 " + id.slice(0, 6) + "…");
   let r;
   try{
     if(!deviceId) await pickDevice();
-    if(method === 4){ r = await takeOver(); if(r.ok) r = await sendPlay(id); }
-    else r = direct() ? await sendPlay(id) : await queueNext(id, method === 2);
+    r = await takeOver();
+    if(r.ok) r = await sendPlay(id);
     if(r.status === 404){
       await pickDevice();
-      if(!deviceId){ restoreVol(); playing = false; setIcon(); note("找不到 Spotify 裝置，請回首頁確認 Spotify 已開啟。"); return; }
-      r = direct() ? await sendPlay(id) : await queueNext(id, method === 2);
+      if(!deviceId){ playing = false; setIcon(); note("找不到 Spotify 裝置，請回首頁確認 Spotify 已開啟。"); return; }
+      r = await takeOver();
+      if(r.ok) r = await sendPlay(id);
     }
-    if(!r.ok && ![401, 403, 429].includes(r.status)) r = direct() ? await queueNext(id, true) : await sendPlay(id);   // 另一條路當備援
-  }catch(e){ restoreVol(); handleErr(e); return; }
+    if(!r.ok && ![401, 403, 429].includes(r.status)) r = await queueNext(id);
+  }catch(e){ handleErr(e); return; }
   if(!r.ok){
-    restoreVol(); playing = false; setIcon();
+    playing = false; setIcon();
     if(r.status === 401) authLost();
     else if(r.status === 403) note("Spotify 拒絕了請求，請確認帳號是 Premium 且已加入 User Management。");
     else if(r.status === 429) note("請求太頻繁，請稍等幾秒再掃。");
@@ -380,7 +359,7 @@ async function playTrack(id){
   note("");
   setTimeout(() => verify(id, 0), 1500);
 }
-async function verify(id, attempt){       // 向 Spotify 確認實際在播的歌，不一致就改用另一條路重試一次
+async function verify(id, attempt){       // 向 Spotify 確認實際在播的歌，不一致就改用備援重試一次
   if(latestId !== id) return;
   try{
     const r = await spot("/me/player", {method:"GET"});
@@ -388,9 +367,9 @@ async function verify(id, attempt){       // 向 Spotify 確認實際在播的�
     const j = await r.json(), it = j.item || {};
     const same = it.id === id || (it.linked_from && it.linked_from.id === id);
     L("確認：" + (same ? "是新歌" : "不是新歌(" + (it.name || "無") + ")") + " 播放中=" + j.is_playing + " 進度=" + j.progress_ms + "ms");
-    if(same){ restoreVol(); return; }
-    if(attempt === 0){ if(direct()) await queueNext(id, true); else await sendPlay(id); setTimeout(() => verify(id, 1), 1800); }
-    else { restoreVol(); note("Spotify 沒有切換到這首歌，請再掃一次。"); }
+    if(same) return;
+    if(attempt === 0){ await queueNext(id); setTimeout(() => verify(id, 1), 1800); }
+    else note("Spotify 沒有切換到這首歌，請再掃一次。");
   }catch(e){}
 }
 
@@ -404,8 +383,6 @@ $("next").onclick = () => { playing = false; setIcon(); prepareNext(); show("B")
 
 (async () => {
   await handleRedirect(); await refreshSpotify();
-  const lv = store.get("vol");               // 上次在靜音狀態離開頁面：把音量還原
-  if(lv && spOK){ store.del("vol"); setVol(Number(lv)).catch(() => {}); }
 })();
 </script>
 </body>

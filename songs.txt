@@ -20,7 +20,7 @@ https://open.spotify.com/track/0ewtF8O6LaGnSxjQDD2SeE | 忍者亂太郎 | 1995
 https://open.spotify.com/track/0IL7LGrnYObWYyYaJ3GzWr | 神劍闖江湖 | 1998
 https://open.spotify.com/track/6yEblNtkfQPMbrb2FovkQo | 犬夜叉 | 2001
 https://open.spotify.com/track/36KIqc3VRtPF074AfNmslY | 中華一番 | 1999
-https://open.spotify.com/track/7ehux42uSQOUuhWS4yPBbb | Keroro軍曹 | 2005
+https://open.spotify.com/track/48YCWc71PakPPX5NudHimy | Keroro軍曹 | 2005
 https://open.spotify.com/track/15NI3z9ZDoh8xnq9S8zbe8 | 爆走兄弟 | 1997
 https://open.spotify.com/track/6JYOAZLjPb42PV3yo7y6wu | 閃電霹靂車 | 1995
 https://open.spotify.com/track/6B4c305vY9vEzL75DsHS9x | 聖鬥士星矢 | 2004
@@ -44,12 +44,12 @@ https://open.spotify.com/track/1GBaUP4H3c3uhBKbOdw7qB | 魔法少年賈修 | 200
 https://open.spotify.com/track/2sWX88zQVINYlGHcW2qVBZ | 九龍珠 | 1996
 https://open.spotify.com/track/6YGVqlZffytQmnvHdQ7qBP | 秀逗魔導士 | 1996
 https://open.spotify.com/track/5VZn5Gsn2ckFJ2bmRo9GPe | 魯邦三世 | 1996
-https://open.spotify.com/track/6jBNUlTbv3fyn5t4izsdMa | 鋼之鍊金術師 | 2005
+https://open.spotify.com/track/4OQq1bcP12GQQXJNupxqfR | 鋼之鍊金術師 | 2005
 https://open.spotify.com/track/1rDhZxZJs7PX9zRakJARLS | 哈姆太郎 | 2002
 https://open.spotify.com/track/4I710qdCFqAZ7IkPI6Ee8q | 我們這一家 | 2004
 https://open.spotify.com/track/7lufGl3epecISJiLBWsWDO | 怪醫黑傑克 | 2005
 https://open.spotify.com/track/5BWUhb5fg3yXJLddvjwXDo | 路人超能100 | 2016
-https://open.spotify.com/track/7khzhR511XIZbIPQzSKHoj | 進擊的巨人 | 2013
+https://open.spotify.com/track/1xCBvRMTKSS35zuD98o8a6 | 進擊的巨人 | 2013
 https://open.spotify.com/track/2bqiThpGqC2cAMo2TQpkkr | 封神演義 | 2001 
 https://open.spotify.com/track/3tG8GlUglv0ovwJMjH3EsT | 閃靈二人組 | 2003
 https://open.spotify.com/track/0v7AN8ZSjJJYjs9sjXsws5 | 烘焙王 | 2006
@@ -74,15 +74,15 @@ https://open.spotify.com/track/0qMip0B2D4ePEjBJvAtYre | 鬼滅之刃 | 2019
 https://open.spotify.com/track/0WjYHf18yTqGEQjLRHLNWp | Re:從零開始的異世界生活 | 2016
 https://open.spotify.com/track/0lPfqcI3A8gQ9971nXxgq6 | 藍色監獄 | 2022
 https://open.spotify.com/track/6z9CufsaIqjivAx4aK6h7R | 東京復仇者 | 2021
-https://open.spotify.com/track/2Mc5QfLWIRAUtofhoayRXR | 關於我轉生變成史萊姆這檔事 | 2018
+https://open.spotify.com/track/2Mc5QfLWIRAUtofhoayRXR | 關於我轉生//變成史萊姆這檔事 | 2018
 https://open.spotify.com/track/1tjOClAkdMxDfYPO0xvGbG | 我的英雄學院 | 2016
 https://open.spotify.com/track/0PY7EFmEa52bsJ12xSq4B5 | 暗殺教室 | 2016
-https://open.spotify.com/track/4LjIQmt1t6NjpM0tpttzjo | 葬送的芙莉蓮 | 2023
-https://open.spotify.com/track/0wskvXJMntyq6cx1gGUfiS | 涼宮春日的憂鬱 | 2008
+https://open.spotify.com/track/3IQfe1CaR2vuk3CJwjTDCz | 葬送的芙莉蓮 | 2023
+https://open.spotify.com/track/2yvmPp76lP4qG8ulICaGIo | 涼宮春日的憂鬱 | 2008
 https://open.spotify.com/track/3fVp2Aogx25r5B31ZM9fQw | 灼眼的夏娜 | 2007
 https://open.spotify.com/track/1774XGEDmmV7ynAzCQHrhU | 紫羅蘭永恆花園 | 2018
 https://open.spotify.com/track/0eHv2HCxtNv1g3IiydZHjO | 光之美少女 | 2005
-https://open.spotify.com/track/46gSk82duJtX3TTA182ruG | 電馭叛客：邊緣行者 | 2022
+https://open.spotify.com/track/7mykoq6R3BArsSpNDjFQTm | 電馭叛客：邊緣行者 | 2022
 https://open.spotify.com/track/1M9G7rtS145mE3KLwErInn | 狼與辛香料 | 2010
 https://open.spotify.com/track/4Ji17AjAdjf83FsIDcXe0J | 孤獨搖滾 | 2022
 https://open.spotify.com/track/2EmkTBTh964LQen4Vz0svg | 藥師少女的獨語 | 2023
@@ -104,7 +104,7 @@ https://open.spotify.com/track/7bTwUygo2Fl1GwPidJXxo0 | 絕對無敵雷神王 | 
 https://open.spotify.com/track/2BlDX1yfT0ea5wo0vjCKKa | MAGI魔奇少年 | 2013
 https://open.spotify.com/track/70L678TIFls9qDuGmOftaI | 男女蹺蹺板 | 1999
 https://open.spotify.com/track/0sHbdxyepJ11nCCUEOin35 | 終末的女武神 | 2021
-https://open.spotify.com/track/4qQTqlOWCftZYufh9uUzO9 | 無職轉生 -到了異世界就拿出真本事- | 2021
+https://open.spotify.com/track/4qQTqlOWCftZYufh9uUzO9 | 無職轉生//到了異世界就拿出真本事 | 2021
 https://open.spotify.com/track/2dMvgACc6ePE6sdF3DMwV2 | 魔法水果籃 | 2007
 https://open.spotify.com/track/13LAWsgJRQelNrEr5csuX0 | 吉伊卡哇 | 2024
 https://open.spotify.com/track/3tKctaOTES54dOySqLRoKV | PUI PUI 天竺鼠車車 | 2021
@@ -117,14 +117,14 @@ https://open.spotify.com/track/3k64vNcgYPkETG7TNgpW4o | 國王排名 | 2021
 https://open.spotify.com/track/4BvuZVf9KyBN3QiPfeI9hw | 刀劍神域 | 2013
 https://open.spotify.com/track/7pcTLUekZJQnzDOUDuExVJ | 煙花 | 2017
 https://open.spotify.com/track/4XootENzEQ3gMtnuJZYq0O | 驅魔少年 | 2013
-https://open.spotify.com/track/08q2CrXYf1ZaMbcKViPdVA | JoJo的奇妙冒險 | 2017
+https://open.spotify.com/track/17VP4tofJ3evJbtY8Tk1Qi | JoJo的奇妙冒險 | 2017
 https://open.spotify.com/track/1tuMDuMSHZ9V2SQveJCuPS | 機動戰士鋼彈SEED | 2003
 https://open.spotify.com/track/02vDwuivCUItpzPXDx38Vi | 烈火之炎 | 1999
-https://open.spotify.com/track/4n5f6vydWvNsCcQH6p1Bmw | 你的名字 | 2016
+https://open.spotify.com/track/2DLrgv7HhJanCuD8L9uJLR | 你的名字 | 2016
 https://open.spotify.com/track/1n1y2kFPISpF9WGD3JaFo5 | 鈴芽之旅 | 2023
 https://open.spotify.com/track/6CRX3ENpLq42r0iBSjOqr1 | 天氣之子 | 2019
 https://open.spotify.com/track/1rTlWpZleUqSzCXPMpBYNs | 風之谷 | 2025
-https://open.spotify.com/track/31E8YKD0j4cI1R0gfocCtb | 輝夜姬想讓人告白 -天才們的戀愛頭腦戰- | 2019
+https://open.spotify.com/track/31E8YKD0j4cI1R0gfocCtb | 輝夜姬想讓人告白//天才們的戀愛頭腦戰 | 2019
 https://open.spotify.com/track/0wKJYrx60mXT7pxpxEb7fl | 龍貓 | 2021
 https://open.spotify.com/track/7yP33tFCGkT9xktikbpQbI | 魔女宅急便 | 2023
 https://open.spotify.com/track/5P8lyudWE7HQxb4ludLbEm | 化物語 | 2018
@@ -146,7 +146,7 @@ https://open.spotify.com/track/4XObDlhGp6sREJoZj2lFv2 | 坂本日常 | 2025
 https://open.spotify.com/track/0AiRpK3u9OeM37Wsdkk8eJ | 創聖的大天使 | 2009
 https://open.spotify.com/track/1SqKx8ek6w2v6XYPQROobR | 食戟之靈 | 2016
 https://open.spotify.com/track/2NuiSe3kccW97YHkCtGKKA | 鬼神童子 | 1996
-https://open.spotify.com/track/2gZwqdbZr6Q1WGTCWYzF7m | 慎重勇者-這個勇者明明超TUEEE卻過度謹慎- | 2019
+https://open.spotify.com/track/2gZwqdbZr6Q1WGTCWYzF7m | 慎重勇者//這個勇者明明超TUEEE卻過度謹慎 | 2019
 https://open.spotify.com/track/0kdqcbwei4MDWFEX5f33yG | 肌肉魔法使 | 2023
 https://open.spotify.com/track/58L34DMcHQgAkDTWATNrCa | 真珠美人魚 | 2005
 https://open.spotify.com/track/7xm0KJMfeaJQmQdDxAipiY | 派對咖孔明 | 2022
@@ -157,7 +157,7 @@ https://open.spotify.com/track/1FeLpvQSsUW5d4itl1smHS | 德克斯特的實驗室
 https://open.spotify.com/track/7nAondilSTorwnkwEnhvSd | 雞與牛 | 1995
 https://open.spotify.com/track/64e40KU3Zjtab5OBXmN2Sf | 阿達一族 | 1994
 https://open.spotify.com/track/6QFgdoo8aOvPwdcV3205WQ | 飛天小女警 | 2000
-https://open.spotify.com/track/0gthY07uquYTZXfg1Kc5EX | 海綿寶寶 | 2006
+https://open.spotify.com/track/2qJv6Rs4pMUaFyVM0y6qhF | 海綿寶寶 | 2006
 https://open.spotify.com/track/6nppI8XESx6w2wpzk7fSvh | 武士傑克 | 2002
 https://open.spotify.com/track/0FYOgpYN8IJpBSk5YLfTWz | 企鵝家族 | 1990
 https://open.spotify.com/track/6dyQ50j0xkSocR1tMWZKj0 | 探險活寶 | 2011
@@ -177,7 +177,7 @@ https://open.spotify.com/track/33EcmYsTQVIGRGnGPOfTwu | 史努比 | 1980
 https://open.spotify.com/track/7m7vnK7yutMGhI63SDeZNO | 藍色小精靈 | 1984
 https://open.spotify.com/track/4QpB8RyVWCAcZ5bWRk14bo | 忍者龜 | 1990
 https://open.spotify.com/track/6qKr5DEHMhyD8HugUyD19C | 湯瑪士小火車 | 2000
-https://open.spotify.com/track/6fj8ZoJ1m4FgBvlqHws8yz | 天線寶寶 | 1999
+https://open.spotify.com/track/3s8PAyGCkC82CZte3qfNBV | 天線寶寶 | 1999
 https://open.spotify.com/track/4YAD1DpoDZAsbBsfjd8nAl | 笑笑羊 | 2008
 https://open.spotify.com/track/2KeQ0y8JM5mN1ZlUEnfFZI | 阿甘妙世界 | 2011
 https://open.spotify.com/track/2stkLJ0JNcXkIRDNF3ld6c | 玩具總動員 | 1997

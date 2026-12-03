@@ -59,7 +59,7 @@ https://open.spotify.com/track/5k2cwXO1SiiBjMz9FDUja5 | 家庭教師 | 2007
 https://open.spotify.com/track/68iZdH6Vo4z8B5nYQMPJrt | 魔神英雄傳 | 1992
 https://open.spotify.com/track/7KRIVYAdAvTWaR7Mzfmnbv | 黑執事 | 2009
 https://open.spotify.com/track/6Kea3ZUA2pFUmjITKadcln | 第一神拳 | 2003
-https://open.spotify.com/track/0smQd1tF4A9r5CbfG17rJf | 頭文字D | 2002
+https://open.spotify.com/track/6DlPa2rrVK3BygXJ48WYo3 | 頭文字D | 2002
 https://open.spotify.com/track/6bPPyigCphBBQ9781j6eKM | 反叛的魯路修 | 2010
 https://open.spotify.com/track/5DBOBP2zmNUXSOzb7Syywd | 銀魂 | 2008
 https://open.spotify.com/track/2uqxIVBp03x9OsINjrKoR3 | 福星小子 | 1991
@@ -101,7 +101,7 @@ https://open.spotify.com/track/1ocxu4f7ZOjOcwAbqQ8l1T | 我想成為影之強者
 https://open.spotify.com/track/01HcvUGKvU9Czl4z3A4sQI | 來自深淵 | 2017
 https://open.spotify.com/track/36u3OBG0C5T7021zsyrfxn | Overlord | 2016
 https://open.spotify.com/track/7bTwUygo2Fl1GwPidJXxo0 | 絕對無敵雷神王 | 1994
-https://open.spotify.com/track/2BlDX1yfT0ea5wo0vjCKKa | MAGI魔奇少年 | 2013
+https://open.spotify.com/track/3mz4a9TGjb2kOzIpe5F3hW | MAGI魔奇少年 | 2013
 https://open.spotify.com/track/70L678TIFls9qDuGmOftaI | 男女蹺蹺板 | 1999
 https://open.spotify.com/track/0sHbdxyepJ11nCCUEOin35 | 終末的女武神 | 2021
 https://open.spotify.com/track/4qQTqlOWCftZYufh9uUzO9 | 無職轉生//到了異世界就拿出真本事 | 2021
@@ -220,3 +220,23 @@ https://open.spotify.com/track/4w9soAM7IrmYDhSXLp14p6 | 超級瑪利歐兄弟電
 https://open.spotify.com/track/3KkXRkHbMCARz0aVfEt68P | 蜘蛛人：新宇宙 | 2018
 https://open.spotify.com/track/3eTgg18rKBD30Hef1gv0wz | 腦筋急轉彎 | 2015
 https://open.spotify.com/track/02JIdsrod3BYucThfUFDUX | 料理鼠王 | 2007
+https://open.spotify.com/track/5CXCoK5wi0qBD0WQA0yn7n | K-ON！輕音部 | 2010
+https://open.spotify.com/track/3q9teBasxFUcoER5o2PAeV | 麵包超人 | 1998
+https://open.spotify.com/track/2oHefMYkCmfEGtD0RZ0GoW | 奇巧計程車 | 2021
+https://open.spotify.com/track/478MR37OX1FZV8ngGCqemn | 為美好的世界獻上祝福 | 2017
+https://open.spotify.com/track/6qvGElxbdY05WAdYsboIFB | 小紅帽恰恰 | 1998
+https://open.spotify.com/track/1n9PxPzeyPYuI9DOOQ5aYI | 東島丹三郎想成為假面騎士 | 2025
+https://open.spotify.com/track/2qEIVphvwMEkE35CXxdWAT | 狂賭之淵 | 2018
+https://open.spotify.com/track/7FpABRyv5TaZz0llkhjPgc | 堀與宮村 | 2021
+https://open.spotify.com/track/5xFwRfS04DIMZ1IqMjAU3O | Clevatess//魔獸之王與嬰兒與屍之勇者 | 2025
+https://open.spotify.com/track/1p0WZg4NXoNVGj2AuoLJe7 | 七大罪 | 2015
+https://open.spotify.com/track/5E1hr7NnHvDrLtahibIyh3 | FAIRY TAIL魔導少年//妖精的尾巴 | 2010
+https://open.spotify.com/track/17fJfBzsjOCGCtYPoyO5ke | 搖滾樂是淑女的嗜好 | 2025
+https://open.spotify.com/track/7cY72qcPthFHHVHKTfDISb | 影子籃球員//黑子的籃球 | 2012
+https://open.spotify.com/track/6bfDSsy4wnpn6B0de8Qrbx | Dr.STONE 新石紀 | 2019
+https://open.spotify.com/track/7JgBlEV4AbeHVhaTczGdTg | 天國大魔境 | 2023
+https://open.spotify.com/track/348NF6vX0Yh22xvH0EZEro | 躲在超市後門抽菸的兩人 | 2026
+https://open.spotify.com/track/5J6S56NcaCPw4h0W1uTzE7 | 在下坂本，有何貴幹？ | 2016
+https://open.spotify.com/track/0UuMRmKDZSuSlUbTg5F3MG | 攻殼機動隊 | 2004
+https://open.spotify.com/track/7MD0x0EKmgS2NIDbattC22 | 月光下的異世界之旅 | 2021
+https://open.spotify.com/track/2BlDX1yfT0ea5wo0vjCKKa | 四月是你的謊言 | 2014
